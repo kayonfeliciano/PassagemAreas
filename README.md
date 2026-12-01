@@ -80,3 +80,13 @@ A partir do cruzamento entre **55.000 reservas** (`reservas.csv`) e **10.600 voo
 
 * **Python 3** (`pandas`, `matplotlib`, `seaborn`, `statistics`)
 * **Google Colaboratory** (ambiente de desenvolvimento e análise)
+
+---
+
+## 🤖 Nota de Transparência (Uso de Inteligência Artificial)
+
+Durante o desenvolvimento deste projeto, ferramentas de Inteligência Artificial generativa foram utilizadas como **assistente técnico de apoio** nas seguintes frentes:
+
+* **Tira-dúvidas pontuais:** Esclarecimento de sintaxe em Python (`pandas` e `seaborn`), boas práticas de manipulação de datas e resolução de comandos de versionamento no Git/GitHub.
+* **Visualização de dados:** Refinamento estético e formatação dos gráficos comparativos exportados para o repositório.
+* **Documentação e relatório:** Apoio na estruturação editorial e diagramação do relatório executivo em PDF e deste `README.md`.
